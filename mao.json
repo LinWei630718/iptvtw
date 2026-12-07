@@ -22,6 +22,15 @@
             "changeable": 0
         },
 		{
+            "key": "hsj",
+            "name": "華視界",
+            "type": 3,
+            "api": "./python/hsj.py",
+            "searchable": 1,
+            "filterable": 0,
+            "changeable": 0
+        },
+		{
             "key": "omofun",
             "name": "OmoFun動漫",
             "type": 3,
