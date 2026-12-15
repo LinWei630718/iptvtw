@@ -13,33 +13,6 @@
 			"ext":{"module_name":"DouYu"}
         },
 		{
-            "key": "anbovod",
-            "name": "安博點播",
-            "type": 3,
-            "api": "./python/anbo_vod.py",
-            "searchable": 1,
-            "filterable": 0,
-            "changeable": 0
-        },
-		{
-            "key": "anbolive",
-            "name": "安博直播",
-            "type": 3,
-            "api": "./python/anbo_live.py",
-            "searchable": 1,
-            "filterable": 0,
-            "changeable": 0
-        },
-		{
-            "key": "anbolivenoset",
-            "name": "安博直播未設置",
-            "type": 3,
-            "api": "./python/anbo_live_noset.py",
-            "searchable": 1,
-            "filterable": 0,
-            "changeable": 0
-        },
-		{
             "key": "hgtv",
             "name": "🍎紅果短劇",
             "type": 3,
