@@ -31,15 +31,6 @@
             "changeable": 0
         },
 		{
-            "key": "minidrama",
-            "name": "喜福短劇",
-            "type": 3,
-            "api": "./python/minidrama.py",
-            "searchable": 1,
-            "filterable": 0,
-            "changeable": 0
-        },
-		{
             "key": "hsj",
             "name": "華視界",
             "type": 3,
